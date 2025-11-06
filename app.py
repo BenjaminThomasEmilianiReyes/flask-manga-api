@@ -1,3 +1,4 @@
+# This is a simple REST API for managing manga data
 from flask import Flask
 from flask_restful import Api, Resource, reqparse
 from flask_sqlalchemy import SQLAlchemy
